@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learner's Health Survey Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eeeeee;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .form-container {
+            background: white;
+            max-width: 850px;
+            margin: auto;
+            padding: 30px;
+            border: 1px solid #cccccc;
+        }
+
+        .header {
+            text-align: center;
+            line-height: 1.4;
+            font-size: 14px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 21px;
+            margin-top: 25px;
+        }
+
+        h3 {
+            font-size: 17px;
+            margin-top: 25px;
+        }
+
+        .student-info {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 15px;
+        }
+
+        .field {
+            margin-bottom: 15px;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        input[type="date"] {
+            border: none;
+            border-bottom: 1px solid black;
+            padding: 5px;
+            font-size: 15px;
+            max-width: 100%;
+        }
+
+        .line-input {
+            width: 65%;
+        }
+
+        .age-input {
+            width: 70%;
+        }
+
+        .symptoms {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin: 15px 0;
+        }
+
+        .symptoms label,
+        .options label {
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .other-symptoms {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .other-symptoms input {
+            width: 95%;
+            margin-bottom: 15px;
+        }
+
+        .question {
+            margin: 22px 0;
+            line-height: 1.7;
+        }
+
+        .options {
+            margin-left: 20px;
+        }
+
+        .reason {
+            width: 70%;
+        }
+
+        .signature {
+            margin: 60px auto 10px;
+            text-align: center;
+            max-width: 350px;
+        }
+
+        .signature input {
+            width: 100%;
+            text-align: center;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        button {
+            padding: 10px 22px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 600px) {
+            .form-container {
+                padding: 15px;
+            }
+
+            .student-info,
+            .symptoms,
+            .other-symptoms {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .form-container {
+                border: none;
+                max-width: 100%;
+            }
+
+            .buttons {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-container">
+
+    <div class="header">
+        <strong>Republic of the Philippines</strong><br>
+        <strong>Department of Education</strong><br>
+        Region VIII - Eastern Visayas<br>
+        Schools Division of Calbayog City<br>
+        <strong>PILAR NATIONAL AGRICULTURAL HIGH SCHOOL</strong><br>
+        School ID: 303648<br>
+        P-4 Brgy. Pilar, Oquendo III District,
+        Calbayog City, Western Samar 6710
+    </div>
+
+    <hr>
+
+    <h2>
+        LEARNER'S HEALTH SURVEY FORM<br>
+        (Limited Face to Face Classes)
+    </h2>
+
+    <form>
+
+        <div class="student-info">
+
+            <div>
+                <div class="field">
+                    <label>NGARAN SAN BATA:</label><br>
+                    <input type="text" name="child_name"
+                           class="line-input" required>
+                </div>
+
+                <div class="field">
+                    <label>NAGARAN SAN KAG-ANAK:</label><br>
+                    <input type="text" name="parent_name"
+                           class="line-input" required>
+                </div>
+            </div>
+
+            <div>
+                <div class="field">
+                    <label>EDAD:</label><br>
+                    <input type="number" name="age" min="1"
+                           max="120" class="age-input" required>
+                </div>
+
+                <div class="field">
+                    <label>PETSA:</label><br>
+                    <input type="date" name="date" required>
+                </div>
+            </div>
+
+        </div>
+
+        <h3>MEDICAL HISTORY:</h3>
+
+        <p>
+            An imo anak may-ada o naka-eksperyensya sini nga
+            mga masunod nga sakit o sintomas san naglabay nga
+            katorse (14) ka-adlaw.
+        </p>
+
+        <p>
+            Alayun pag tsek (/) kun may-ada sira gin-aabat san
+            ira lawas nga sakit o sintomas, ekis (X) naman kun
+            waray sira gin-aabat.
+        </p>
+
+        <div class="symptoms">
+
+            <div>
+                <label>
+                    <input type="checkbox" name="symptoms"
+                           value="Mapag-ad an but-ol">
+                    Mapag-ad an but-ol
+                </label>
+
+                <label>
+                    <input type="checkbox" name="symptoms"
+                           value="Masakit an ulo">
+                    Masakit an ulo
+                </label>
+
+                <label>
+                    <input type="checkbox" name="symptoms"
+                           value="Nawad-ad panrasa ngan panhumot">
+                    Nawad-ad panrasa ngan panhumot
+                </label>
+
+                <label>
+                    <input type="checkbox" name="symptoms"
+                           value="Sip-on">
+                    Sip-on
+                </label>
+            </div>
+
+            <div>
+                <label>
+                    <input type="checkbox" name="symptoms"
+                           value="Magsakit an kalawasan">
+                    Magsakit an kalawasan
+                </label>
+
+                <label>
+                    <input type="checkbox" name="symptoms"
+                           value="Hanumohom o hiranat">
+                    Hanumuhom/hiranat
+                </label>
+
+                <label>
+                    <input type="checkbox" name="symptoms"
+                           value="Ubo">
+                    Ubo
+                </label>
+
+                <label>
+                    <input type="checkbox" name="symptoms"
+                           value="Hikab">
+                    Hikab
+                </label>
+            </div>
+
+        </div>
+
+        <p>
+            Iba pa nga sakit nga may-ada o gin-aabat an iyo anak,
+            alayun pag surat:
+        </p>
+
+        <div class="other-symptoms">
+            <div>
+                <input type="text" name="other_symptom1">
+                <input type="text" name="other_symptom2">
+                <input type="text" name="other_symptom3">
+            </div>
+
+            <div>
+                <input type="text" name="other_symptom4">
+                <input type="text" name="other_symptom5">
+                <input type="text" name="other_symptom6">
+            </div>
+        </div>
+
+        <hr>
+
+        <p>
+            Alayun pagbaton san mga masunod nga paki-ana.
+        </p>
+
+        <div class="question">
+
+            <strong>
+                1. May naka-upod ba kamo o an imo miyembro san
+                pamilya nga nag-positibo san COVID-19?
+            </strong>
+
+            <div class="options">
+                <label>
+                    <input type="radio" name="covid_family"
+                           value="May-ada" required>
+                    May-ada
+                </label>
+
+                <label>
+                    <input type="radio" name="covid_family"
+                           value="Wara">
+                    Wara
+                </label>
+            </div>
+
+        </div>
+
+        <div class="question">
+
+            <strong>
+                2. Natugot ka ba nga an imo anak mahi-ungay o
+                umatinder san sinisiring nga "Limited Face to
+                Face Classes"?
+            </strong>
+
+            <div class="options">
+                <label>
+                    <input type="radio" name="face_to_face"
+                           value="Oo natugot" required>
+                    Oo natugot
+                </label>
+
+                <label>
+                    <input type="radio" name="face_to_face"
+                           value="Dire natugot">
+                    Dire natugot
+                </label>
+
+                <label>
+                    Rason san dire pagtugot:
+                    <input type="text" name="reason"
+                           class="reason">
+                </label>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="question">
+
+            <strong>
+                3. Kun natugot ka san ika-duha nga paki-ana,
+                naruyag ka ba nga bakunahan san bisan nanu nga
+                klase san bakuna an imo anak para maka-ungay san
+                "Limited Face to Face Classes"?
+            </strong>
+
+            <div class="options">
+                <label>
+                    <input type="radio" name="vaccination"
+                           value="Oo" required>
+                    Oo
+                </label>
+
+                <label>
+                    <input type="radio" name="vaccination"
+                           value="Dire">
+                    Dire
+                </label>
+
+                <label>
+                    Rason san dire pagtugot:
+                    <input type="text" name="vaccine_reason"
+                           class="reason">
+                </label>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="signature">
+            <input type="text" name="signature" required>
+            <strong>Pirma san Kag-anak</strong>
+        </div>
+
+        <div class="buttons">
+            <button type="submit">Submit</button>
+            <button type="reset">Clear Form</button>
+            <button type="button" onclick="window.print()">
+                Print Form
+            </button>
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title> Alcaraz Jovinisa | My Portfolio</title>
+
+    <style>
+        /* UNIVERSAL DESIGN */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f4f5fb;
+            color: #25243a;
+            line-height: 1.7;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #e674e2, #e683d5, #e67aea);
+            color: white;
+            text-align: center;
+            padding: 75px 20px;
+        }
+
+        header h1 {
+            color: white;
+            font-size: 42px;
+            letter-spacing: 2px;
+            margin-bottom: 13px;
+        }
+
+        header p {
+            color: #e3dcf5;
+            font-size: 16px;
+        }
+
+        /* NAVIGATION */
+        .navbar {
+            background: #972e8d;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .navbar a {
+            display: block;
+            padding: 16px 22px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            background: #972e8d;
+            color: #ffffff;
+        }
+
+        /* MAIN CONTAINER */
+        main {
+            max-width: 1400px;
+            margin: 35px auto;
+            padding: 0 25px;
+            display: grid;
+            grid-template-columns: 280px 1fr 1fr;
+            gap: 25px;
+            align-items: start;
+        }
+
+        /* SIDEBAR */
+        aside {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(35, 25, 70, 0.08);
+            border-top: 5px solid #693ca0;
+        }
+
+        aside h3 {
+            color: #493477;
+            margin-bottom: 12px;
+            font-size: 13px;
+        }
+
+        aside p {
+            font-size: 13px;
+            margin-bottom: 18px;
+            color: #55546a;
+        }
+
+        aside ul {
+            list-style: none;
+            margin-top: 15px;
+        }
+
+        aside li {
+            margin-bottom: 9px;
+        }
+
+        aside li a {
+            display: block;
+            text-decoration: none;
+            background: #f3effb;
+            color: #493477;
+            padding: 10px 12px;
+            border-radius: 7px;
+            font-size: 13px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        aside li a:hover {
+            background: #cb3ec1;
+            color: white;
+            transform: translateX(5px);
+        }
+
+        /* CONTENT SECTIONS */
+        section, article {
+            min-width: 0;
+        }
+
+        section h2,
+        article h2 {
+            color: #493477;
+            font-size: 13px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e5def2;
+        }
+
+        section h3,
+        article h3 {
+            color: #8b56d6;
+            margin: 15px 0 8px;
+        }
+
+        section p,
+        article p {
+            color: #55546a;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        section a,
+        article a {
+            color: #7c3ba7;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        section a:hover,
+        article a:hover {
+            color: #d04d91;
+            text-decoration: underline;
+        }
+
+        /* CONTENT CARDS */
+        section h2,
+        article h2 {
+            background: white;
+            padding: 17px;
+            border-radius: 10px 10px 0 0;
+        }
+
+        section p,
+        article p {
+            background: white;
+            padding: 15px;
+            border-radius: 0 0 10px 10px;
+        }
+
+        section hr,
+        article hr {
+            border: none;
+            border-top: 2px solid #e5def2;
+            margin: 25px 0;
+        }
+
+        /* INFORMATION BOX */
+        .info-box {
+            background: linear-gradient(135deg, #ee64dc, #a555a5);
+            padding: 22px;
+            border-radius: 12px;
+            margin: 15px 0;
+            color: white;
+        }
+
+        .info-box h3,
+        .info-box p {
+            color: white;
+            background: transparent;
+            padding: 0;
+        }
+
+        /* TABLE */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 15px 0 25px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            font-size: 13px;
+        }
+
+        th {
+            background: #c14dbf;
+            color: white;
+            padding: 13px;
+            text-align: left;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #eeeaf5;
+            color: #55546a;
+        }
+
+        tr:hover td {
+            background: #f3effb;
+        }
+
+        /* CODE */
+        code {
+            background: #eee8f8;
+            color: #493477;
+            padding: 3px 6px;
+            border-radius: 4px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #a23ba4;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            color: #e3dcf5;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media screen and (max-width: 1050px) {
+            main {
+                grid-template-columns: 250px 1fr;
+            }
+
+            article {
+                grid-column: 2;
+            }
+        }
+
+        @media screen and (max-width: 700px) {
+            header {
+                padding: 50px 15px;
+            }
+
+            header h1 {
+                font-size: 30px;
+            }
+
+            .navbar ul {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .navbar a {
+                padding: 12px;
+            }
+
+            main {
+                display: flex;
+                flex-direction: column;
+                padding: 0 15px;
+                margin: 20px auto;
+            }
+
+            aside, section, article {
+                width: 100%;
+            }
+
+            section h2,
+            article h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!--HEADER-->
+    <header>
+        <h1>Alcaraz, Jovinisa A.</h1>
+        <p>Introduction — BSOA Student at Northwest Samar State University (NwSSU), Calbayog City</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="#">About Me</a></li>
+            <li><a href="#">Exercise 1</a></li>
+            <li><a href="#">Exercise 2</a></li>
+            <li><a href="#about">Exercise 3</a></li>
+            <li><a href="#about">Exercise 4</a></li>
+            <li><a href="#exercises">Exercises 5</a></li>
+            <li><a href="#schedule">Exercise 7</a></li>
+            <li><a href="#journey">Exercise 8</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- SIDEBAR -->
+        <aside id="about">
+            <div class="info-box">
+            <h2>About Me</h2>
+
+            <b>"Due tomorrow?
+                Do tomorrow"</b>
+
+            <h3>A student pursuing a Bachelor of Science in Office Administration (BSOA)
+            at Northwest Samar State University (NwSSU), Calbayog City. My coursework includes
+            office systems, administrative practices, shorthand, and web design.</h3>
+
+            <h3 id="exercises">Exercises List</h3>
+            <p>Check out my exercises:</p>
+
+            <ul>
+                <li><a href="https://www.facebook.com/groups/161438246915707/permalink/855246604201531/?mibextid=rS40aB7S9Ucbxw6v" target="_blank">Exercise 1 (Video Introduction)</a></li>
+
+                <li><a href="index (1).html">Exercise 2:Reseach Chapter 1</a></li>
+
+                <li><a href="index (2).html">Exercise 3:Formatted Text</a></li>
+
+                <li><a href="index (3).html">Exercise 4: Music and Vedio Feature — Romantic devotion</a></li>
+
+                <li><a href="index (4).html">Exercise 5: Daily Personal Schedule</a></li>
+
+                <li><a href="index (5).html">Exercise 6: Daily Lesson Plan</a></li>
+
+                <li><a href="index (6).html">Exercise 7: My Journey as a College Student</a></li>
+
+                <li><a href="index (7).html">Exercise 8: CSS Color Exercise</a></li>
+            </ul>
+
+        </aside>
+
+        <!-- SECTION: EXERCISES 1 TO 4 -->
+        <section>
+             <div class="info-box">
+            <h3>Exercise 1: Video Exercise In Mid Term</h3>
+            <h2>
+                This exercise features my video Introduction submission shared on Facebook. You can
+                view it directly here:
+                <a 
+                href=https://www.facebook.com/share/v/19wWjQc1Yk>Exercise 1 Video Introduction on Facebook</a>.
+            </h2>
+            <div class="info-box">
+            <h3>Exercise 1: GROWTH AND YIELD OF SWEET POTATO AS AFFECTED BY DIFFERENT LEVELS OF COMPLEET FERTILIZER </h3>
+
+        <h1><mark> CHAPTER- I</mark></h1>
+            <h2>Introduction</h2>
+
+            <h2>
+                Sweet potato is a versatile ingredient or now material for various commercial and industrial products, beside being
+                staple food for many filipinos. Sweet potato contains protien,strach, sugar and rich in vitamin A. This can be cooked
+                fresh or dried and can be used as ingredient in the manufacture of alcohol, soy sauce, beverage,animal.
+                (Dindo M. Campilan, Philippines Root Crops Information Service, VISCA Baybay leyte. 65212-A Philippines). 
+            </h2>
+
+            <hr>
+            <div class="info-box">
+            <h3>Exercise 2:Formatted Text</h3>
+
+            <h2>
+                In this formatting exercise, I practiced text-level HTML elements such as
+                <code>&lt;mark&gt;</code>, <code>&lt;ins&gt;</code>, <code>&lt;del&gt;</code>,
+                <code>&lt;sup&gt;</code>, <code>&lt;sub&gt;</code>, and
+                <code>&lt;abbr&gt;</code> on the <abbr title="Occupational Safety and Health">OSH</abbr>
+                chapter text, highlighting revisions like <del>Labor</del>
+                <ins>Xabor</ins> and <mark>CHAPTER 1</mark>.
+            </h2>
+
+            <hr>
+
+            <div class="info-box">
+                <h3>Exercise 3: Music and Vedio Feature — "IF" BY BREAD</h3>
+
+            <h2>
+                So as part of my multimedia exercises, I explored this video and the lyrics of 
+                the song <b>"If" by Bread (written by David Gates in 1971)</b> are about <i>deep,
+                unshakeable devotion and wanting to stay by someone's side through every stage of life even 
+                to the end of the world.</i>
+            
+            </h2>
+
+        </section>
+
+        <!-- ARTICLE: EXERCISES 4 to 4-->
+        <article>
+
+            <h2 id="schedule">Exercise 4: My Daily Personal Schedule</h2>
+
+            <div class="info-box">
+                <h3>My Daily Personal Schedule</h3>
+                <p>
+                    This excercise show my daily personal activities in my day from morning to evening.
+                </p>
+            </div>
+
+            <h3>Sample Daily Time Block</h3>
+
+            <table border="1" width="100%">
+
+<tr>
+    <th>Time / Period</th>
+    <th>Monday</th>
+    <th>Tuesday</th>
+    <th>Wednesday</th>
+</tr>
+
+<tr>
+    <td>6:00–6:30 AM</td>
+    <td>Wake up</td>
+    <td>Wake up</td>
+    <td>Wake up</td>
+</tr>
+
+<tr>
+    <td>7:30–9:00 AM</td>
+    <td>Prepare/Travel</td>
+    <td>GE 7</td>
+    <td>Prepare/Travel</td>
+</tr>
+
+<tr>
+    <td>9:00–10:30 AM</td>
+    <td>Free time</td>
+    <td>OAD Elec 1</td>
+    <td>PE 3</td>
+</tr>
+
+<tr>
+    <td>10:30–12:00 PM</td>
+    <td>GE 6</td>
+    <td>Free time</td>
+    <td>GE 6</td>
+</tr>
+
+<tr>
+    <td>12:00–1:00 PM</td>
+    <td>Lunch</td>
+    <td>Lunch</td>
+    <td>Lunch</td>
+</tr>
+
+<tr>
+    <td>1:00–2:30 PM</td>
+    <td>OAD Elec 2</td>
+    <td>Rest/Study</td>
+    <td>OAD Elec 2</td>
+</tr>
+
+<tr>
+    <td>2:30–4:00 PM</td>
+    <td>OAD Prof Elec. 3 Lab</td>
+    <td>OFAD 6</td>
+    <td>OAD Prof Elec. 3 Lec</td>
+</tr>
+
+<tr>
+    <td>4:00–5:30 PM</td>
+    <td>OAD Prof Elec. 3 Lab</td>
+    <td>Go home/Rest</td>
+    <td>OAD Prof Elec. 3 Lec</td>
+</tr>
+
+<tr>
+    <td>7:00–8:30 PM</td>
+    <td>OAD Prof Elec. 2</td>
+    <td>Assignments</td>
+    <td>OAD Prof Elec. 2</td>
+</tr>
+
+<tr>
+    <td>8:30–9:30 PM</td>
+    <td>Go home/Rest</td>
+    <td>Free time</td>
+    <td>Go home/Rest</td>
+</tr>
+
+<tr>
+    <td>9:30 to 10:30 PM</td>
+    <td> Prepare for bed and sleep</td>
+    <td>Prepare for bed and sleep</td>
+    <td>Prepare for bed and sleep</td>
+</tr>
+</table>
+        </article>
+
+        <!-- ARTICLE: EXERCISES 5 TO 8 -->
+        <article>
+
+        </table>
+
+            <hr>
+            <div class="info-box">
+            <h3>Exercise 5: LEARNER'S HEALTH SURVEY FORM</h2>
+
+            <h2>
+                This Form collects learner's personal information, age, and medical history. To help
+                the school check the health condition of learners and promote safety during face-to-face class.
+            </h2>
+            </article>
+
+            
+         <!-- ARTICLE: EXERCISES 5 TO 8 -->
+         <article>
+            <div class="info-box">
+            <h3>Exercise 7: CSS Color Exercise</hh3>
+
+            <h2>
+                This page demonstrates CSS styling using HEX (<code>#e9ecf0</code>,
+                <code>#4a2c50</code>), RGB (<code>rgb(40, 116, 166)</code>), and
+                RGBA (<code>rgba(111, 0, 139, 0.904)</code>) color values along with
+                styled headings, links, lists, boxes, and tables.
+            </h2>
+
+            <hr>
+            </article>
+
+            <!-- ARTICLE: EXERCISES 5 TO 8 -->
+        <article>
+            <div class="info-box">
+            <h3 id="journey">Exercise 8: My Journey as a College Student</h3>
+
+            <h2>
+                In this reflection exercise, I wrote about my experience as a college student that being a college student
+                has taught me many things about life, especially how to become independent, responsible, and strong. I 
+                realize that college is not only about studying but also about learning from different experiences and
+                challenges. There are times when I feel tired and miss my family, but I remind myself why I started this 
+                journey. I still have many things to improve, but I am proud of my self for continuing despite the 
+                difficulties. This experience teaches me to trust God's plans, believe in my abilities, and never give up
+                on my dreams.
+            </h2>
+            </article>
+
+            <hr>
+        </article>
+
+         </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Alcaraz, Jovinisa — Web Development Portfolio</p>
+    </footer>
+
+</body>
+</html>
+
+    </header>
+</body>

@@ -1,0 +1,310 @@
+/* UNIVERSAL DESIGN */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f5fb;
+    color: #25243a;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #e674e2, #e683d5, #e67aea);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+header h1 {
+    color: white;
+    font-size: 42px;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+header p {
+    color: #e3dcf5;
+    font-size: 16px;
+}
+
+/* NAVIGATION */
+.navbar {
+    background: #972e8d;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    display: block;
+    padding: 16px 22px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #e674e2;
+    color: white;
+}
+
+/* MAIN CONTAINER */
+main {
+    max-width: 1400px;
+    margin: 35px auto;
+    padding: 0 25px;
+    display: grid;
+    grid-template-columns: 280px 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* SIDEBAR */
+aside {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(35,25,70,0.08);
+    border-top: 5px solid #693ca0;
+}
+
+aside h3 {
+    color: #493477;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+aside p {
+    font-size: 13px;
+    margin-bottom: 18px;
+    color: #55546a;
+}
+
+aside ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+aside li {
+    margin-bottom: 9px;
+}
+
+aside li a {
+    display: block;
+    text-decoration: none;
+    background: #f3effb;
+    color: #493477;
+    padding: 10px 12px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+aside li a:hover {
+    background: #cb3ec1;
+    color: white;
+    transform: translateX(5px);
+}
+
+/* CONTENT SECTIONS */
+section, article {
+    min-width: 0;
+}
+
+section h2,
+article h2 {
+    color: #493477;
+    font-size: 18px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e5def2;
+}
+
+section h3,
+article h3 {
+    color: #8b56d6;
+    margin: 15px 0 8px;
+}
+
+section p,
+article p {
+    color: #55546a;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+section a,
+article a {
+    color: #7c3ba7;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+section a:hover,
+article a:hover {
+    color: #d04d91;
+    text-decoration: underline;
+}
+
+/* CONTENT CARDS */
+section h2,
+article h2 {
+    background: white;
+    padding: 17px;
+    border-radius: 10px;
+}
+
+section p,
+article p {
+    background: white;
+    padding: 15px;
+    border-radius: 0 0 10px 10px;
+}
+
+section hr,
+article hr {
+    border: none;
+    border-top: 2px solid #e5def2;
+    margin: 25px 0;
+}
+
+/* INFORMATION BOX */
+.info-box {
+    background: linear-gradient(135deg, #ee64dc, #a555a5);
+    padding: 22px;
+    border-radius: 12px;
+    margin: 15px 0;
+    color: white;
+}
+
+.info-box h3,
+.info-box p {
+    color: white;
+    background: transparent;
+    padding: 0;
+}
+
+.info-box h2 {
+    color: #493477;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 15px 0 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    font-size: 13px;
+}
+
+th {
+    background: #c14dbf;
+    color: white;
+    padding: 13px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eeeaf5;
+    color: #55546a;
+}
+
+tr:hover td {
+    background: #f3effb;
+}
+
+/* CODE */
+code {
+    background: #eee8f8;
+    color: #493477;
+    padding: 3px 6px;
+    border-radius: 4px;
+}
+
+/* FOOTER */
+footer {
+    background: #a23ba4;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    color: #e3dcf5;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 1050px) {
+    main {
+        grid-template-columns: 250px 1fr;
+    }
+
+    article {
+        grid-column: 2;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    header {
+        padding: 50px 15px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar a {
+        padding: 12px;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        padding: 0 15px;
+        margin: 20px auto;
+    }
+
+    aside, section, article {
+        width: 100%;
+    }
+
+    section h2,
+    article h2 {
+        font-size: 16px;
+    }
+
+    table {
+        font-size: 11px;
+    }
+
+    th, td {
+        padding: 8px 5px;
+    }
+}
